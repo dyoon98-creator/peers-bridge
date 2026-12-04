@@ -3,7 +3,7 @@ set -euo pipefail
 
 TAG='[openbot-host]'
 RELEASES_API='https://api.github.com/repos/nightly-labs/openbot/releases'
-DEFAULT_BROKER_URL='https://peers.insightflo.si'
+DEFAULT_BROKER_URL='http://127.0.0.1:7899'
 
 say() {
     printf '%s %s\n' "$TAG" "$*"
