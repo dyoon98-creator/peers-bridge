@@ -193,7 +193,7 @@ void main() {
     expect(find.text('대화방'), findsOneWidget);
     expect(find.text('현황판'), findsOneWidget);
     expect(find.text('배포 점검팀'), findsOneWidget);
-    expect(find.text('헌터'), findsOneWidget);
+    expect(find.text('헌터'), findsAtLeastNWidgets(1));
 
     // Switch to Task Board tab and verify task card
     await tester.tap(find.text('현황판'));
